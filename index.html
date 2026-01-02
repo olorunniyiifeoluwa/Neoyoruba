@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neoyoruba | Yoruba Language Services</title>
+  <style>
+    :root {
+      --gold: #b08d28;
+      --dark: #0f0f0f;
+      --light: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body {
+      background: var(--dark);
+      color: var(--light);
+      line-height: 1.7;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      background: radial-gradient(circle at top, #1c1c1c, #000);
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: var(--gold);
+    }
+
+    header p {
+      max-width: 700px;
+      margin: 1rem auto;
+      font-size: 1.1rem;
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.8rem 2rem;
+      background: linear-gradient(135deg, #c9a23f, #8a6a18);
+      color: #000;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .cta:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(176,141,40,0.6);
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      font-size: 2.2rem;
+      text-align: center;
+    }
+
+    .services, .why-us {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .slider {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .slider .card {
+      animation: slide 24s infinite;
+    }
+
+    .card {
+      background: #161616;
+      padding: 1.8rem;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+
+    .team {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .member {
+      text-align: center;
+      background: #161616;
+      padding: 2rem;
+      border-radius: 20px;
+    }
+
+    .photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  object-fit: cover;
+  border: 3px solid var(--gold);
+}
+
+
+    .pattern {
+      background-image: repeating-linear-gradient(
+        45deg,
+        rgba(176,141,40,0.15),
+        rgba(176,141,40,0.15) 10px,
+        transparent 10px,
+        transparent 20px
+      );
+    }
+
+    footer {
+      background: #000;
+      padding: 2rem;
+      text-align: center;
+      color: #aaa;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slide {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>Neoyoruba</h1>
+      <p>Professional Yoruba translation, teaching, and proofreading delivered through a collaborative partnership for accuracy, speed, and cultural depth.</p><a href="#contact" class="cta">Order on Fiverr</a>
+      <a href="https://www.upwork.com/freelancers/~014eb973972beaf633?s=1017484851352699003" class="cta" style="margin-left:1rem;">Contact me on Upwork</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      We are a professional Yoruba language service team led by <strong>Ifeoluwa Olorunniyi</strong>, officially partnered with <strong>Abiodun Ayomide Samuel</strong> from Ogun State. Having collaborated on multiple Yoruba projects, we now work together to provide clients with double-checked accuracy, faster turnaround times, and culturally authentic Yoruba communication.
+    </p>
+  </section>
+
+  <section>
+    <h2>Our Services</h2>
+    <div class="services slider">
+      <div class="card">
+        <div class="photo">Verified Fiverr Review</div>
+        <p>“Thank you very much, this is great and will be useful to learn from. I appreciate the effort you put into this.”</p>
+        <strong>— United States ⭐⭐⭐⭐⭐</strong>
+      </div>
+      <div class="card">
+        <div class="photo">Verified Fiverr Review</div>
+        <p>“Quick and accurate translation from English to Yoruba. Delivery was a voice recording with good quality.”</p>
+        <strong>— United States ⭐⭐⭐⭐⭐</strong>
+      </div>
+      <div class="card">
+        <div class="photo">Verified Fiverr Review</div>
+        <p>“Amazing service from a very eloquent professional translator.”</p>
+        <strong>— Germany ⭐⭐⭐⭐⭐</strong>
+      </div>
+      <div class="card">
+        <div class="photo">Verified Fiverr Review</div>
+        <p>“She has amazing translation skills. Will use her services again in future.”</p>
+        <strong>— United States ⭐⭐⭐⭐⭐</strong>
+      </div>
+      <div class="card">
+        <div class="photo">Verified Fiverr Review</div>
+        <p>“Very self-managed, proactive, and clear. Would highly recommend and will be working with her again.”</p>
+        <strong>— Hong Kong ⭐⭐⭐⭐⭐</strong>
+      </div>
+      <div class="card">
+        <div class="photo">Verified Fiverr Review</div>
+        <p>“She translated and transcribed excellently. I highly recommend and will definitely use again.”</p>
+        <strong>— United States ⭐⭐⭐⭐⭐</strong>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why Work With Us</h2>
+    <div class="why-us">
+      <div class="card">Two native Yoruba specialists on every project</div>
+      <div class="card">Collaborative review for higher accuracy</div>
+      <div class="card">Faster delivery without compromising quality</div>
+      <div class="card">Professional communication & reliability</div>
+    </div>
+  </section>
+
+  <section class="pattern">
+    <h2>Meet the Team</h2>
+    <div class="team">
+      <div class="member">
+        <img src="ifeoluwa.jpg" alt="Ifeoluwa Olorunniyi" class="photo">
+        <h3 style="color:var(--gold)">Ifeoluwa Olorunniyi</h3>
+        <p>Yoruba Translator • Proofreader • Teacher</p>
+      </div>
+      <div class="member">
+        <img src="abiodun.jpg" alt="Abiodun Ayomide Samuel" class="photo">
+        <h3 style="color:var(--gold)">Abiodun Ayomide Samuel</h3>
+        <p>Yoruba Language Specialist • Cultural Reviewer</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Client Testimonials</h2>
+    <p style="text-align:center; margin-bottom:2rem; color:#ccc;">Trusted by clients across the US, Europe, and Asia</p>
+    <div class="services">
+      <div class="card">
+        <div class="photo">Client Photo</div>
+        <p>“Excellent Yoruba translation with great cultural accuracy. Communication was smooth and delivery was fast.”</p>
+      </div>
+      <div class="card">
+        <div class="photo">Client Photo</div>
+        <p>“Very professional service. Having two reviewers really showed in the quality of the final work.”</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="pattern">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">📧 Email: <strong>olorunniyiifeoluwarhoda@gmail.com</strong></p>
+    <p style="text-align:center;">🟢 Fiverr: <a href="https://www.fiverr.com/s/R7Z1qRN" style="color:#b08d28;">https://www.fiverr.com/s/R7Z1qRN</a><br>🟢 Upwork: <a href="https://www.upwork.com/freelancers/~014eb973972beaf633?s=1017484851352699003" style="color:#b08d28;">View Profile</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Yoruba Language Services • Powered by Collaboration</p>
+  </footer>
+
+</body>
+</html>
